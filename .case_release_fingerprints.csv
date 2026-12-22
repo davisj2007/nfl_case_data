@@ -1,0 +1,8 @@
+file,md5
+README.md,56b586b1dcbac94f2af69290c9fc067d
+CASE_CAVEATS.md,0506bc13b0f3c4a4604cdb12aaa51d46
+CASE_DICTIONARY.md,bd5145ec19a4c6be70e3e5a83495cb97
+LICENSE.md,aa7e27d3f62e5f4506b023fe7f08b342
+examples/join_to_nflfastr.R,d37d9fceac64f45e24fc733ccc56d1a4
+examples/weekly_table.R,79906e175addb1edbe51015ce37c06b0
+examples/game_path.R,6101f87b53cabc579fb755c820c1cd1a
